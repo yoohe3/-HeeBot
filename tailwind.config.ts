@@ -47,6 +47,14 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        "chat-bubble": {
+          DEFAULT: "hsl(var(--chat-bubble))",
+          foreground: "hsl(var(--chat-bubble-foreground))",
+        },
+        "chat-bubble-other": {
+          DEFAULT: "hsl(var(--chat-bubble-other))",
+          foreground: "hsl(var(--chat-bubble-other-foreground))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
